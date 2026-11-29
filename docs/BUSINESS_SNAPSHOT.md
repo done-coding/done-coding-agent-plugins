@@ -19,4 +19,4 @@ done-coding 的 AI 编码工具**插件市场目录**：让 Claude Code 与 Code
 
 ## 待定
 
-- 方法类 skill（harness-workspace / harness-search）是否以插件形式经本市场分发（backlog `hd8ue4`，需用户裁决；目前不经本市场分发）。
+- 方法类 skill 是否经本市场分发，需用户裁决；目前不经本市场分发。若分发，须先发成 npm 包，再在两份市场目录各加一条。

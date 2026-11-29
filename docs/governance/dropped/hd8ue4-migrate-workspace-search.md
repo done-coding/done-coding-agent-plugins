@@ -4,6 +4,8 @@ title: 迁入 workspace / search 两个方法类 skill（逐条重判 + 依赖�
 modules: [method]
 created: 2026-10-02
 parent: ""
+dropped: 不成立：整条是把本机全局目录下的两个 skill 拷进本仓 skills/，与硬规则 1「插件内容一律来自已发布的 npm 包、本仓不拷贝 skill」及「本仓不放 skill 内容」冲突，也违背 2026-11-29 定的「只认依赖」。方法类 skill 若要经本市场分发，应先由上游发成 npm 包，再在两份市场目录各加一条，届时另立需求
+dropped_at: 2026-11-29
 ---
 
 ## 要做

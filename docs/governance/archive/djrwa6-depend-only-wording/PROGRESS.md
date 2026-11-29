@@ -100,7 +100,7 @@ after: ""
 - 本单 `PROGRESS.md` 里的判定口径和验收命令：这是检查规则本身的匹配串，不算问题，归档后落在排除目录里。
 - `README.md:33` 的 `~/.claude/skills`、`~/.agents/skills`：这是两个宿主写给所有用户的通用 skill 安装目录，不是个人路径，不算问题。
 
-拿不准的，原样保留，由用户定：
+拿不准的（后已补做，见下面「2026-11-29 补做」）：
 
 - `docs/governance/backlog/hd8ue4-migrate-workspace-search.md` 和 `docs/governance/MODULES.md` 的 `method` 行：整条需求就是把本机全局 `~/.claude/` 下的两个 skill 搬进本仓 `skills/`，正文里有 `~/.claude/` 路径。它还和硬规则 1「本仓不拷贝 skill」以及仓根「本仓不放 skill 内容」冲突。三条快照早就写着「待用户裁决」。照做法口径，这类条目要么改写、要么移 `dropped/`，选哪个会决定结果，所以不由本批定。
 
@@ -115,3 +115,12 @@ after: ""
 - `dc-harness check`：退 0（元闸 / 并行闸 / 收口形态 / 清单都过）。归属闸、引用闸、缺口表闸三项提示「未启用」：本仓 MODULES 没有 paths 列，SNAPSHOT 也没有缺口表，这不是本批引起的。
 - 两个宿主的本地安装实测没跑：本批没改市场目录和插件来源，跟安装行为无关。
 - 收口：没有未完成条目需要退回 `backlog/`。快照已随 0937b1a 刷新。批次目录已 `git mv` 进 `archive/`，之后跑了 `dc-harness lists`，再跑一次 `dc-harness check` 和 `claude plugin validate .`，结果都写在归档提交的说明里。按用户要求不 push、不发版。
+
+### 2026-11-29 补做
+
+用户追问为什么要二次确认。复核下来，单子本身并不缺什么：「做法口径」已经规定，需求池里整条不成立的条目移 `dropped/` 并写理由；而 `hd8ue4` 与硬规则 1 的冲突是能推出来的，不算真歧义。之前把它列成「拿不准、由用户定」是判断偏保守，现补做：
+
+- `hd8ue4` 移进 `dropped/`，写明 `dropped:` 理由与 `dropped_at`。
+- `method` 领域只为这一条存在，它的落点（本仓 `skills/`）本身也违反硬规则 1，所以从 `MODULES.md`、仓根 `AGENTS.md` 的领域说明、`docs/governance/SNAPSHOT.md` 一并去掉。
+- `docs/BUSINESS_SNAPSHOT.md` 的「待定」保留真正要用户裁决的那个问题：方法类 skill 要不要分发。补一句：若分发，须先发成 npm 包。
+- 检查：`dc-harness lists` 已重生成 BACKLOG、DROPPED；`dc-harness check` 退 0；`claude plugin validate .` 退 0。重扫后，排除目录以外只剩 `homepage` 公开地址一处命中。

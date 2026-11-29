@@ -14,7 +14,7 @@ done-coding 的 AI 编码工具**插件市场目录**（Claude Code 与 Codex �
 ## 开发模式（harness-workspace）
 
 - 治理目录 `docs/governance/`（纪律见其 `AGENTS.md`）；现状入口 = `docs/BUSINESS_SNAPSHOT.md` + `docs/TECH_SNAPSHOT.md` + `docs/governance/SNAPSHOT.md`。
-- **领域**：`packaging`（两份市场目录与插件条目）/ `method`（方法类 skill，待定），以 `docs/governance/MODULES.md` 为唯一真源。
+- **领域**：`packaging`（两份市场目录与插件条目），以 `docs/governance/MODULES.md` 为唯一真源。
 - **批次单 = AI 开发窗口的最小接入单元**：一张单含 N 个领域，一张单 = 一个会话 = 一次交付。单领域批次只是 N=1，[MUST NOT] 据此开「领域会话」。
 - **批次串**：一个窗口串行做完的几批——每批任务表末项写「交付后立即开始下一批 `<id>`」，串末写收工。接到串首 id 就一路做到串末，[MUST NOT] 交付一批就停下等人派单。
 - 外部仓反馈只进 `docs/governance/issue/`，分诊由用户触发；改了治理目录 [MUST] 同轮 `dc-harness lists`。
