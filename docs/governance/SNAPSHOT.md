@@ -14,7 +14,7 @@
 
 ## 外部依赖
 
-插件内容依赖 done-coding-cli 发布的 `@done-coding/cli-skills`（2026-10-23 已发 0.3.0）；skill 改动回 done-coding-cli。
+插件内容依赖 npm 包 `@done-coding/cli-skills`（不钉版本取 `latest`，2026-11-29 为 0.10.1）；本仓不手改 skill，发现问题记在本仓并告诉用户。
 
 ## 共享骨架 / 独占点
 

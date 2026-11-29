@@ -16,7 +16,7 @@
 ## 关键事实（2026-10-23 实测：Claude Code 2.1.283、Codex 0.162.1）
 
 - 两宿主均支持 npm 插件来源：安装时拉取 npm 包、不执行 install 脚本，插件根下 `skills/` 即 skill。
-- 包内插件清单：`@done-coding/cli-skills` 0.3.0 不带清单——Claude 以市场条目为清单（`claude plugin list` 显示 `Version: unknown`），Codex 自动生成 `.codex-plugin/plugin.json`。done-coding-cli 已改为构建时随包生成 `.claude-plugin/plugin.json`、`.codex-plugin/plugin.json`（版本随 package.json），下一次发版后生效。
+- 包内插件清单：`@done-coding/cli-skills` 0.3.0 不带清单——Claude 以市场条目为清单（`claude plugin list` 显示 `Version: unknown`），Codex 自动生成 `.codex-plugin/plugin.json`。2026-11-29 查包内容：`latest` 0.10.1 已随包带 `.claude-plugin/plugin.json`、`.codex-plugin/plugin.json`（版本随 package.json）；两宿主装 0.10.1 的效果未重测。
 - Codex 安装后可用 skill 为 `done-coding:cli-generator` 等 4 项；Claude 安装成功、已启用，插件缓存含 4 个 skill。
 - 插件名 `done-coding` 即 skill 命名空间前缀；市场名 `done-coding`，安装 id `done-coding@done-coding`。
 

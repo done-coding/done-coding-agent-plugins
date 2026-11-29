@@ -15,8 +15,8 @@ done-coding 的 AI 编码工具**插件市场目录**：让 Claude Code 与 Code
 ## 使用方
 
 - 个人机器：Claude `/plugin marketplace add done-coding/done-coding-agent-plugins` + `/plugin install done-coding@done-coding`；Codex `codex plugin marketplace add …` + `codex plugin add done-coding@done-coding`（见 README）。
-- dotfiles 作为使用方，只在各宿主配置里声明市场与启用的插件，本仓不感知 dotfiles。
+- 其他使用方只在各宿主配置里声明市场与启用的插件，本仓不感知使用方。
 
 ## 待定
 
-- 方法类 skill（harness-workspace / harness-search）是否以插件形式经本市场分发（backlog `hd8ue4`，需用户裁决；现由 dotfiles 统一维护）。
+- 方法类 skill（harness-workspace / harness-search）是否以插件形式经本市场分发（backlog `hd8ue4`，需用户裁决；目前不经本市场分发）。

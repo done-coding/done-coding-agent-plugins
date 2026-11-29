@@ -35,7 +35,7 @@ done-coding 的 AI 编码工具**插件市场目录**（Claude Code 与 Codex �
 
 ## 硬规则
 
-1. [MUST] 插件内容一律来自已发布的 npm 包，本仓 [MUST NOT] 拷贝或手改 skill；skill 改动回所属包的仓库（如 done-coding-cli）提 issue。
+1. [MUST] 插件内容一律来自已发布的 npm 包，本仓 [MUST NOT] 拷贝或手改 skill；发现插件内容有问题，记在本仓并告诉用户，是否向上游提、提给谁由用户定。
 4. [MUST] 两份市场目录（Claude / Codex）的插件条目保持一一对应（同名、同来源）；新增 / 改动时两边同改，并以 `claude plugin validate .` 及两宿主本地安装实测验收。
 2. [MUST] 插件内容 [MUST NOT] 含个人 / 业务信息（本机路径、私人目录、账号）——仓库公开。
-3. [MUST] 改全局体系（`~/.dotfiles`）不在本仓批次内做，向其 issue 收件箱提。
+3. [MUST] 改全局体系（全局指令、skills、settings）不在本仓批次内做；有意见记在本仓并告诉用户，是否提、提到哪由用户定。

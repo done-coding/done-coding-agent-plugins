@@ -46,5 +46,5 @@ parent: "" # 拆批 / 冻结期改需求时填父条目 id
 
 ## 本仓专属
 
-- `skills/` 下由 cli-skills 同步来的 CLI 类 skill [MUST NOT] 手改，改动回 done-coding-cli 提 issue。
-- 改 `~/.claude` 体系层（如移除本机原版 skill）不在本仓批次内做，按全局规则另走 `~/.claude` 的 specs + Gate。
+- 插件内容来自已发布的包，本仓 [MUST NOT] 手改；发现问题记在本仓并告诉用户，是否向上游提、提给谁由用户定。
+- 改全局体系（如移除全局已装的同名 skill）不在本仓批次内做；记在本仓并告诉用户，由用户定。
