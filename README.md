@@ -4,7 +4,7 @@ done-coding 的 AI 编码工具**插件市场**：只放市场目录，插件内
 
 | 插件 | 内容来源 | 提供的 skill |
 |---|---|---|
-| `done-coding` | npm [`@done-coding/cli-skills`](https://www.npmjs.com/package/@done-coding/cli-skills)（`latest`） | `create-done-coding` 用模板建项目 · `cli-generator` 具名批次生成 · `module-generate` 模块模板生成 · `cli-harness` 治理清单 / 治理闸 / 跨仓 issue |
+| `done-coding` | npm [`@done-coding/cli-skills`](https://www.npmjs.com/package/@done-coding/cli-skills)（`latest`） | `create-done-coding` 用模板建项目 · `cli-generator` 具名批次生成 · `module-generate` 模块模板生成 · `cli-harness` 治理清单 / 治理闸 / 跨仓 issue · `done-coding-catalog` 动手前查 done-coding 已有的包与模板 |
 
 ## 安装
 

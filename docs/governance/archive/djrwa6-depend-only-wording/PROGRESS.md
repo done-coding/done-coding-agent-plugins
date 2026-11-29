@@ -124,3 +124,4 @@ after: ""
 - `method` 领域只为这一条存在，它的落点（本仓 `skills/`）本身也违反硬规则 1，所以从 `MODULES.md`、仓根 `AGENTS.md` 的领域说明、`docs/governance/SNAPSHOT.md` 一并去掉。
 - `docs/BUSINESS_SNAPSHOT.md` 的「待定」保留真正要用户裁决的那个问题：方法类 skill 要不要分发。补一句：若分发，须先发成 npm 包。
 - 检查：`dc-harness lists` 已重生成 BACKLOG、DROPPED；`dc-harness check` 退 0；`claude plugin validate .` 退 0。重扫后，排除目录以外只剩 `homepage` 公开地址一处命中。
+- 「其他问题」里的 skill 数量和 `Version: unknown` 两条，已按用户要求另行处理：在隔离的 `CLAUDE_CONFIG_DIR` / `CODEX_HOME` 中装了 0.10.1（Claude Code 2.1.332、Codex 0.167.1），两宿主都显示版本 `0.10.1`，插件缓存里各有 5 个 skill。据此更新了 `README.md`、`docs/BUSINESS_SNAPSHOT.md`、`docs/TECH_SNAPSHOT.md`。没有跑 `codex exec` 让模型列出 skill。

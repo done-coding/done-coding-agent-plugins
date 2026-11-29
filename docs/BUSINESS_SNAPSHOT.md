@@ -10,7 +10,7 @@ done-coding 的 AI 编码工具**插件市场目录**：让 Claude Code 与 Code
 
 | 插件 | 来源 | 提供 |
 |---|---|---|
-| `done-coding` | npm `@done-coding/cli-skills`（`latest`） | `create-done-coding` · `cli-generator` · `module-generate` · `cli-harness`（宿主内以 `done-coding:<名>` 出现） |
+| `done-coding` | npm `@done-coding/cli-skills`（`latest`） | `create-done-coding` · `cli-generator` · `module-generate` · `cli-harness` · `done-coding-catalog`（宿主内以 `done-coding:<名>` 出现） |
 
 ## 使用方
 
