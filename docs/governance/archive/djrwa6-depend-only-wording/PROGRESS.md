@@ -66,9 +66,9 @@ after: ""
 
 | 项 | 状态 | 交付 sha |
 | --- | --- | --- |
-| 仓根 `AGENTS.md` 硬规则第 1 条、`docs/governance/AGENTS.md`「本仓专属」第 1 条：改为「插件内容来自已发布的包，本仓不手改；发现问题记在本仓并告诉用户，是否向上游提、提给谁由用户定」 | 已做 | |
-| 现行文档：`docs/TECH_SNAPSHOT.md`、`docs/governance/SNAPSHOT.md` 里把来源写成仓名的地方，改成写包名与版本 | 已做 | |
-| 刷新所涉快照；归档本批并过治理检查 | 进行中 | |
+| 仓根 `AGENTS.md` 硬规则第 1 条、`docs/governance/AGENTS.md`「本仓专属」第 1 条：改为「插件内容来自已发布的包，本仓不手改；发现问题记在本仓并告诉用户，是否向上游提、提给谁由用户定」 | 已做 | 0937b1a |
+| 现行文档：`docs/TECH_SNAPSHOT.md`、`docs/governance/SNAPSHOT.md` 里把来源写成仓名的地方，改成写包名与版本 | 已做 | 0937b1a |
+| 刷新所涉快照；归档本批并过治理检查 | 已做 | 快照随 0937b1a；归档为本单所在的归档提交 |
 
 ## 进度
 
@@ -114,3 +114,4 @@ after: ""
 - `claude plugin validate .`：退 0（Validation passed）。
 - `dc-harness check`：退 0（元闸 / 并行闸 / 收口形态 / 清单都过）。归属闸、引用闸、缺口表闸三项提示「未启用」：本仓 MODULES 没有 paths 列，SNAPSHOT 也没有缺口表，这不是本批引起的。
 - 两个宿主的本地安装实测没跑：本批没改市场目录和插件来源，跟安装行为无关。
+- 收口：没有未完成条目需要退回 `backlog/`。快照已随 0937b1a 刷新。批次目录已 `git mv` 进 `archive/`，之后跑了 `dc-harness lists`，再跑一次 `dc-harness check` 和 `claude plugin validate .`，结果都写在归档提交的说明里。按用户要求不 push、不发版。
