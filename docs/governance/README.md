@@ -8,7 +8,7 @@ scheduling-domain: none
 
 # 治理总纲 — done-coding-agent-plugins
 
-本目录按 harness-workspace 组织：**需求单态**（一条需求正文只在一个文件里，生命周期靠 `git mv` 表达）、**清单与正文分离**（清单由 `dc-harness lists` 生成）、**批次 = 一会话 = 一次交付**。
+本目录按 harness-workspace 组织：**需求单态**（一条需求正文只在一个文件里，生命周期靠 `git mv` 表达）、**清单与正文分离**（清单由 `dc-harness lists` 生成）、**批次 = 一次交代、无人值守做完的一组事**。
 
 ## 文档职责
 
