@@ -21,8 +21,8 @@ after: ""
 
 算问题的：
 
-- 点名本机其他仓的目录名（`done-coding-*`、`done-creating-*`、`business-*`），或用「总协调」「blueprint」及其决定编号、端口段表作依据。
-- 本机路径：`~/Documents/code/…`、`../<别的仓>` 这类写法，包括代码里的缺省值。
+- 点名本机其他仓的目录名，或用「总协调」、跨仓的决策记录及其决定编号、端口段表作依据。
+- 本机路径：家目录下的代码目录、`../<别的仓>` 这类写法，包括代码里的缺省值。
 - 规则里要求本仓会话去别的仓做事（提 issue、改文件、要回执）。
 
 不算问题的：
@@ -47,11 +47,7 @@ after: ""
 
 ## 验收
 
-- 下面的命令在排除「不处理」的目录后，剩下的每一处命中都在本单「进度」里有一句理由：
-
-  ```bash
-  git grep -InE 'blueprint|总协调|Documents/code|\.\./done-(coding|creating)-|done-creating-[a-z]|business-[a-z]+-(studio|steward|patrol)|done-coding-(cli|forge|request|schema|x|config-ui|showcase|template-hub)'
-  ```
+- 用 `git grep -InE` 查四类写法：「总协调」与跨仓决策记录的名字、本机代码目录路径、以 `../` 指向别的仓的相对路径、本机其他仓的目录名。排除「不处理」的目录后，剩下的每一处命中都在本单「进度」里有一句理由。
 
 - `claude plugin validate .` 通过（本批不改市场目录，这一项只是确认没被碰坏）。
 - 本仓规则要求的治理检查与所涉部分自身的检查通过；跑了哪些、没跑哪些及原因写进「进度」。
